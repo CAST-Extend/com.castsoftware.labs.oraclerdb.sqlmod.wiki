@@ -149,11 +149,13 @@ This translates to the following in CAST Enlighten: 
 |matchLink          |SQLMODProcedure|Unknown Cobol Copybook|link between SQLMOD procedure object and Unknown Copybook object.|
 |matchLink          |MODSProcedure|Unknown Cobol Program|link between SQLMOD procedure object and Unknown Cobol Program object.|
 |matchLink          |MODSProcedure|Unknown Cobol Copybook|link between SQLMOD procedure object and Unknown Copybook object.|
+|SELECT/UPDATE/DELETE/INSERT Links|MODSProcedure|Table/View object|link between SQLMOD procedure object and Database  object.|
+|SELECT/UPDATE/DELETE/INSERT Links|SQLMODProcedure|Table/View object|link between SQLMOD procedure object and Database  object.|
 
 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
-
+![zOS_control_to_cobol](raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/Screenshot%202025-06-12%20164618.jpg)
 
 <a name="rules"></a>
 NA
