@@ -27,11 +27,11 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extension for the Oracle RDB SQLMOD Language.
+This is an extension for the Oracle RDB SQLMOD, MODS and GENSQL files.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains Oracle RDB SQLMOD files and you want to view these object types and their links with other objects, then you should install this extension.
+If your application contains Oracle RDB SQLMOD , MODS and GENSQL files and you want to view these object types and their links with other objects, then you should install this extension.
 
 <a name="usecases"></a>
 # Use cases
@@ -129,8 +129,9 @@ The following objects will be displayed in CAST Enlighten.
 |icon|Object ID   |Object Type   | Description |  
 | ---| ----------------|:----------------|:----------------|
 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |SQLMODProcedure|SQLMODProcedure|
-
 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |MODSProcedure|MODSProcedure|
+
+
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
