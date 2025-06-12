@@ -128,8 +128,8 @@ The following objects will be displayed in CAST Enlighten.
 
 |icon|Object ID   |Object Type   | Description |  
 | ---| ----------------|:----------------|:----------------|
-| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |SQLMODProcedure|SQLMODProcedure|
-| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |MODSProcedure|MODSProcedure|
+| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |SQLMODProcedure|SQLMODProcedure for PROCEDURE definition|
+| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |MODSProcedure|MODSProcedure for SQL Cursor definition|
 
 
 This translates to the following in CAST Enlighten: 
