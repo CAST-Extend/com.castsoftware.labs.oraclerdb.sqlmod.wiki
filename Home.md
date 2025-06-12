@@ -106,7 +106,8 @@ The source code for Oracle RDB SQLMOD  need to be delivered with the following 
 |Source Code Type                   | Required Extension |  Mandatory/Optional | Comments   |
 | --------------------------------- | ----------------- |  ------------------ | -------------   |
 | Oracle RDB SQLMOD Source files           | *.SQLMOD   | Mandatory   | N/A   |
-
+| Oracle RDB MODS Source files           | *.MODS| Mandatory   | N/A   |
+| Oracle RDB GENSQL Source files           | *.GENSQL| Mandatory   | N/A   |
 
 
 <a name="analysis"></a>
@@ -129,17 +130,24 @@ The following objects will be displayed in CAST Enlighten.
 | ---| ----------------|:----------------|:----------------|
 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |SQLMODProcedure|SQLMODProcedure|
 
-
+| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclerdb.sqlmod/refs/heads/main/SQLMODProcedure.ICO" alt="SQLMODProcedure" width="32" height="32"> |MODSProcedure|MODSProcedure|
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
 # List of links between custom objects
 | link type       | Caller type    | Callee type     | Comment                                                         | 
 | ----------------|:---------------|:----------------|:----------------------------------------------------------------|
- 
+|useLink          |SQLMODProcedure|MODSProcedure|link between SQLMOD procedure object and MODS procedure object.|
 
 <a name="linksother"></a>
 # List of links with other  objects
+
+| link type       | Caller type    | Callee type     | Comment                                                         | 
+| ----------------|:---------------|:----------------|:----------------------------------------------------------------|
+|matchLink          |SQLMODProcedure|Unknown Cobol Program|link between SQLMOD procedure object and Unknown Cobol Program object.|
+|matchLink          |SQLMODProcedure|Unknown Cobol Copybook|link between SQLMOD procedure object and Unknown Copybook object.|
+|matchLink          |MODSProcedure|Unknown Cobol Program|link between SQLMOD procedure object and Unknown Cobol Program object.|
+|matchLink          |MODSProcedure|Unknown Cobol Copybook|link between SQLMOD procedure object and Unknown Copybook object.|
 
 
 <a name="graphical"></a>
