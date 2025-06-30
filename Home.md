@@ -175,4 +175,7 @@ NA
 # Release Notes
 
 ## Version 1.0.0 Release Notes
-* Initial version created by Cast Labs Community.
+* Initial version created
+
+## Version 1.0.1 Release Notes
+* Added Linux compatability
